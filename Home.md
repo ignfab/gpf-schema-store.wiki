@@ -44,6 +44,16 @@ curl -sS "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabil
 
 ### Prepare Géoplateforme integration
 
+<details>
+<summary>
+Use abstractions to prepare replacement?
+</summary>
+
+- `SearchEngine` <- `MinisearchSearchEngine` / `GpfSearchEngine` ( client for [https://data.geopf.fr/recherche/api/indexes/geoplateforme](https://cartes.gouv.fr/aide/fr/guides-developpeur/tutoriels/gestion-des-index-recherche/index-standard/) )
+- `CollectionStore` <- `LocalCollectionStore` (with overwrites) / `GpfApiCollectionStore` ( client for the OGC API Feature )
+
+</details>
+
 * [ ] **Use an existing metamodel (Table Schema or IGN Validator)** instead of [src](src/types.ts) to align with validation requirements (**not required** for now as **an LLM doesn't parse data and doesn't care about model changes**)
 * [ ] Illustrate the **expected service at Géoplateforme level** with a **Lightweight REST API** :
     * [x] Get all collections (`/api/collections`) - **too fat** for an LLM (seen on GeoServer implementation)
