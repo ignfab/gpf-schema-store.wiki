@@ -11,8 +11,8 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 ## 0.1.x - MVP - allow MCP integration
 
 * [x] [#4](//github.com/ignfab/gpf-schema-store/issues/4) - Improve data management to ease change detection and overwrite updates (create unique file for each WFS FeatureType)
-* [ ] [#5](//github.com/ignfab/gpf-schema-store/issues/5) - Review available data on [data.geopf.fr](http://data.geopf.fr/wfs) and improve filtering to **keep only relevant ones** (remove gpf publication test datasets, local data,...)
-* [ ] [#6](//github.com/ignfab/gpf-schema-store/issues/6) - Integrate the lightweight search engine (`search(q: string)`) based on MiniSearch from the MCP [ignfab/geocontext](https://github.com/ignfab/geocontext))
+* [x] [#5](//github.com/ignfab/gpf-schema-store/issues/5) - Review available data on [data.geopf.fr](http://data.geopf.fr/wfs) and improve filtering to **keep only relevant ones** (remove gpf publication test datasets, local data,...)
+* [x] [#6](//github.com/ignfab/gpf-schema-store/issues/6) - Integrate the lightweight search engine (`search(q: string)`) based on MiniSearch from the MCP [ignfab/geocontext](https://github.com/ignfab/geocontext))
 * [ ] [#8](//github.com/ignfab/gpf-schema-store/issues/8) - Improve logging to avoid problem in the MCP
 
 ## 0.2.x - use more data source
