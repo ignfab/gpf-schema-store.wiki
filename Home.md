@@ -40,7 +40,9 @@ curl -sS "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabil
 
 </details>
 
-## Prepare Géoplateforme integration
+## Ideas for the next steps
+
+### Prepare Géoplateforme integration
 
 * [ ] **Use an existing metamodel (Table Schema or IGN Validator)** instead of [src](src/types.ts) to align with validation requirements (**not required** for now as **an LLM doesn't parse data and doesn't care about model changes**)
 * [ ] Illustrate the **expected service at Géoplateforme level** with a **Lightweight REST API** :
@@ -49,7 +51,12 @@ curl -sS "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabil
     * [ ] Search collection (`/api/collections/search?q={text}`) - **required to allow the MCP to find data**
     * [ ] Get collections by namespace (aka serie) (`/api/collections?namespace=BDTOPO_V3`) - not required for MCP
 
-Create a **lightweight UI** to :
+### Experiment the use an LLM to generate overwrites
+
+- Input : data/wfs/{namespace}/{name}.json + document (HTML/PDF)
+- Output : data/overwrite/{namespace}/{name}.json (**that can be reviewed / completed**)
+
+### Create a lightweight viewer
 
 * [ ] Display collection grouping by product (personal experiment is available here : https://www.quadtreeworld.net/geekeries/wfs-explorer/)
 * [ ] Allow user to **search collection with a form** (as having to use a LLM based tool to find available data is not very eco-friendly...)
