@@ -51,7 +51,7 @@ curl -sS "https://data.geopf.fr/wfs?SERVICE=WFS&VERSION=2.0.0&REQUEST=GetCapabil
     * [ ] Search collection (`/api/collections/search?q={text}`) - **required to allow the MCP to find data**
     * [ ] Get collections by namespace (aka serie) (`/api/collections?namespace=BDTOPO_V3`) - not required for MCP
 
-### Experiment the use an LLM to generate overwrites
+### Experiment the use an LLM to generate schemas
 
 - Input : data/wfs/{namespace}/{name}.json + document (HTML/PDF)
 - Output : data/overwrite/{namespace}/{name}.json (**that can be reviewed / completed**)
