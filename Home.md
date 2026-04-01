@@ -10,9 +10,9 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 
 ## 0.1.x - MVP - allow MCP integration
 
-* [ ] #4 - Improve data management to ease change detection and overwrite updates (create unique file for each WFS FeatureType)
-* [ ] #5 - Review available data on [data.geopf.fr](http://data.geopf.fr/wfs) and improve filtering to **keep only relevant ones** (remove gpf publication test datasets, local data,...)
-* [ ] #6 - Integrate the lightweight search engine (`search(q: string)` based on MiniSearch from the MCP [ignfab/geocontext](https://github.com/ignfab/geocontext))
+* [ ] [#4](//github.com/user/project/issues/#4) - Improve data management to ease change detection and overwrite updates (create unique file for each WFS FeatureType)
+* [ ] [#5](//github.com/user/project/issues/#5) - Review available data on [data.geopf.fr](http://data.geopf.fr/wfs) and improve filtering to **keep only relevant ones** (remove gpf publication test datasets, local data,...)
+* [ ] [#6](//github.com/user/project/issues/#5) - Integrate the lightweight search engine (`search(q: string)` based on MiniSearch from the MCP [ignfab/geocontext](https://github.com/ignfab/geocontext))
 * [ ] Add functional tests for the search :
 
 ```yaml
