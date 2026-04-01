@@ -18,7 +18,7 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 ## 0.2.x - use more data source
 
 * [ ] Retrieve keywords from DescribeFeatureType
-* [ ] Parse namespace to extract metadata (`"ADMINEXPRESS-COG.2026"` -> `{"product": ADMINEXPRESS-COG", "version": "2026"}`)
+* [ ] Parse namespace to extract version (`"ADMINEXPRESS-COG.2026"` -> `{"version": "2026"}`)
 
 <!--
 How to retrieve infos about "ADMINEXPRESS-COG"?
