@@ -19,7 +19,7 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 ```yaml
 - query: "bâtiment"
   expected: ["BDTOPO_V3:batiment","BDCARTO_V5:batiment"]
-#...
+...
 
 ## 0.2.x - use more data source
 
