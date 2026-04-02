@@ -25,8 +25,14 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 
 ## 0.2.x - use more data source
 
+Use more WFS infos :
+
 * [ ] Retrieve keywords from DescribeFeatureType
 * [ ] Parse namespace to extract version (`"ADMINEXPRESS-COG.2026"` -> `{"version": "2026"}`)
+
+Integrate validation schemas : 
+
+* [ ] [#14](https://github.com/ignfab/gpf-schema-store/issues/14) for https://www.geoportail-urbanisme.gouv.fr/ ( wfs_sup / wfs_du / wfs_scot )
 
 <!--
 How to retrieve infos about "ADMINEXPRESS-COG"?
