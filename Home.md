@@ -29,6 +29,7 @@ Use more WFS infos :
 
 * [ ] Retrieve keywords from DescribeFeatureType
 * [ ] Parse namespace to extract version (`"ADMINEXPRESS-COG.2026"` -> `{"version": "2026"}`)
+* [ ] [#16](https://github.com/ignfab/gpf-schema-store/issues/16) Gather more internal metadata. Revisit the first naive metadata extraction.
 
 Integrate validation schemas : 
 
