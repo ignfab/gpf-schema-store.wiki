@@ -41,7 +41,7 @@ How to retrieve infos about "ADMINEXPRESS-COG"?
 Notify cartes.gouv.fr team that it could be useful to have an URL like `https://cartes.gouv.fr/api/products/ADMINEXPRESS-COG` to retrieve metadata (and **ensure it doesn't exists for now** before facing ISO 19115 metadata...)
 -->
 
-* [ ] Retrieve relevant informations from ISO 19115 metadata from https://data.geopf.fr/csw ⚠️ **Tables schema not included in these metadata** ⚠️
+* [ ] [#17](https://github.com/ignfab/gpf-schema-store/issues/17) Retrieve relevant informations from ISO 19115 metadata from https://data.geopf.fr/csw ⚠️ **Tables schema not included in these metadata** ⚠️
 
 <details>
 <summary>=>ISO 19115 is not trivial!</summary>
