@@ -14,19 +14,19 @@ Goal : This project should be replaced by Geoplateforme **API calls providing a 
 * [x] [#5](//github.com/ignfab/gpf-schema-store/issues/5) - Review available data on [data.geopf.fr](http://data.geopf.fr/wfs) and improve filtering to **keep only relevant ones** (remove gpf publication test datasets, local data,...)
 * [x] [#6](//github.com/ignfab/gpf-schema-store/issues/6) - Integrate the lightweight search engine (`search(q: string)`) based on MiniSearch from the MCP [ignfab/geocontext](https://github.com/ignfab/geocontext))
 * [x] [#8](//github.com/ignfab/gpf-schema-store/issues/8) - Improve logging to avoid problem in the MCP
-* [ ] [#6](//github.com/ignfab/gpf-schema-store/issues/6) Add functional tests for the search :
+* [x] [#6](//github.com/ignfab/gpf-schema-store/issues/6) Add functional tests for the search :
 
 ```yaml
 - query: "bâtiment"
   expected: ["BDTOPO_V3:batiment","BDCARTO_V5:batiment"]
 ...
 ```
-* [ ] [#6](//github.com/ignfab/gpf-schema-store/issues/6) Define a first working strategy for the search to match expectations (ponderate between datasets, ...)
 
 ## 0.2.x - use more data source
 
 Use more WFS infos :
 
+* [ ] [#6](//github.com/ignfab/gpf-schema-store/issues/6) Define a first working strategy for the search to match expectations (ponderate between datasets, ...)
 * [ ] Retrieve keywords from DescribeFeatureType
 * [ ] Parse namespace to extract version (`"ADMINEXPRESS-COG.2026"` -> `{"version": "2026"}`)
 * [ ] [#16](https://github.com/ignfab/gpf-schema-store/issues/16) Gather more internal metadata. Revisit the first naive metadata extraction.
