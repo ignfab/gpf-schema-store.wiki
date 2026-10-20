@@ -1,6 +1,7 @@
 * [[Roadmap|Home]]
 * [[Datasets analysis|Datasets-Analysis]]
   * [[Datasets activés|Datasets-Enabled]]
+  * [[Datasets à activer ?|Datasets-To-Enable]]
   * [[Forêt|Datasets-Theme-Foret]]
   * [[Agriculture-Sols|Datasets-Theme-Agriculture-Sols]]
   * [[Environnement|Datasets-Theme-Environnement]]
