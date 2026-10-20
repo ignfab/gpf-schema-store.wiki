@@ -56,35 +56,35 @@ Le titre de section est l'identifiant du dataset, ce qui donne une ancre stable 
 | [[Forêt\|Datasets-Theme-Foret]] | [Zones à prospecter (forêts subnaturelles)](Datasets-Theme-Foret#ignf_pna-zones-a-prospecter) | IGN | Métropole | 1 (absente de la fiche) | Forêts anciennes sur une commune | — |
 | [[Forêt\|Datasets-Theme-Foret]] | [DEBROUSSAILLEMENT](Datasets-Theme-Foret#ignf_debroussaillement) | IGN | 45 départements | 1 | Ma maison est-elle soumise aux OLD ? | — |
 | [[Forêt\|Datasets-Theme-Foret]] | [PRSF](Datasets-Theme-Foret#ignf_prsf) | IGN & partenaires | Métropole + DROM | 4 | Point de rencontre des secours le plus proche | — |
-| Agriculture-Sols | RPG (`IGNF_RPG`) | IGN | | | *à analyser* | |
-| Agriculture-Sols | BCAE (`IGNF_BCAE`) | IGN | | | *à analyser* | |
-| Agriculture-Sols | Délimitations parcellaires AOC viticoles (`INAO_AOC-VITICOLES`) | INAO | | | *à analyser* | |
-| Agriculture-Sols | ONRB (`pailles_cereales`) | | | | *à analyser* | |
-| Agriculture-Sols | Sols dominants de France métropolitaine (`osfd95caa37-…`) | | | | *à analyser* | |
-| Agriculture-Sols | Vibrisses du RMQS (`osf63e6c177-…`) | | | | *à analyser* | |
-| Agriculture-Sols | Cartogrammes RMQS 2001-2009 (`osfde26f53e-…`) | | | | *à analyser* | |
-| Agriculture-Sols | Stocks de carbone des sols (`osff858525a-…`) | | | | *à analyser* | |
-| Environnement | CARHAB - Habitats (`INPN-CARHAB_HABITATS`) | | | | *à analyser* | |
-| Environnement | INPE (`IGNF_INPE`) | IGN | | | *à analyser* | |
-| Environnement | Mesures compensatoires (`CEREMA_MESURES-COMPENSATOIRES`) | Cerema | | | *à analyser* | |
-| Environnement | Masses d'eau « moins que bon » (`MTE_MASSES-EAU`) | MTE | | | *à analyser* | |
-| Environnement | CORINE Land Cover (`MTECT_CORINE-LAND-COVER`) | MTECT | | | *à analyser* | |
-| Littoral-Mer | Délimitations maritimes (`BDML_DELMAR.xml`) | | | | *à analyser* | |
-| Littoral-Mer | Parcelles du Conservatoire du littoral (`CDL_PARCELLES`) | CDL | | | *à analyser* | |
-| Littoral-Mer | Périmètres du Conservatoire du littoral (`CDL_PERIMETRES`) | CDL | | | *à analyser* | |
-| Energie | ENR - Interdiction ZAER sauf toiture (`ENR_INTERDICTION-ZAER-SAUF-TOITURES`) | | | | *à analyser* | |
-| Energie | ENR - Potentiel solaire des toitures (`ENR_POTENTIEL-SOLAIRE-BATIMENT`) | | | | *à analyser* | |
-| Energie | ENR - Zones d'accélération (`ENR_ZAER`) | | | | *à analyser* | |
-| Tourisme | Communes touristiques et stations classées (`ANETT_COMMUNE-TOURISTIQUE-ET-STATION-CLASSEE`) | ANETT | | | *à analyser* | |
-| Tourisme | Villages étapes (`FFVE_VILLAGES-ETAPES`) | FFVE | | | *à analyser* | |
-| Tourisme | Stations vertes (`FSV_STATIONS-VERTES`) | FSV | | | *à analyser* | |
-| Tourisme | Clef Verte (`TERAGIR_CLEF-VERTE`) | Teragir | | | *à analyser* | |
-| Tourisme | Pavillon Bleu (`TERAGIR_PAVILLON-BLEU`) | Teragir | | | *à analyser* | |
-| Tourisme | Traces de randonnée hivernale (`PETZL_TRACES-RANDO-HIVERNALE`) | Petzl | | | *à analyser* | |
-| Transport-Reglementation | Transports exceptionnels (`IGNF_BD-TRANSPORTS-EXCEPTIONNELS`) | IGN | | | *à analyser* | |
-| Transport-Reglementation | Restrictions UAS (`DGAC_RESTRICTIONS-UAS`) | DGAC | | | *à analyser* | |
-| Transport-Reglementation | Voirie DGF (`IGNF_VOIRIE-DGF`) | IGN / DGCL | | | *à analyser* | |
-| Referentiels | Géodésie et nivellement (`IGNF_GEODESIE-ET-NIVELLEMENT`) | IGN | | | *à analyser* | |
-| Referentiels | BD Carto État-Major (`IGNF_BD-CARTO-EM`) | IGN | | | *à analyser* | |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [RPG](Datasets-Theme-Agriculture-Sols#ignf_rpg) | IGN (ASP) | France | ~38 (garder `RPG.LATEST`) | Quelle culture sur cette parcelle ? | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [BCAE](Datasets-Theme-Agriculture-Sols#ignf_bcae) | IGN | Métropole | 3 | Bande tampon BCAE sur cette parcelle ? | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [AOC viticoles](Datasets-Theme-Agriculture-Sols#inao_aoc-viticoles) | INAO | Métropole | 1 | Cette parcelle est-elle en AOC ? | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [ONRB - pailles de céréales](Datasets-Theme-Agriculture-Sols#pailles_cereales) | ONRB (?) | ? | 0 (namespace absent du WFS) | Gisement de paille d'un département | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [Sols dominants](Datasets-Theme-Agriculture-Sols#osfd95caa37-436b-431c-9391-643164f010bb) | INRAE / Gis Sol | Métropole | 2 namespaces (doublon `INRAE_CARTE-SOLS`) | Type de sol dominant à un lieu | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [Vibrisses RMQS](Datasets-Theme-Agriculture-Sols#osf63e6c177-455e-5805-b70b-0894ee1c7174) | INRAE / Gis Sol | Métropole | 3 (1 utile) | Seuil d'anomalie en plomb autour d'un lieu | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [Cartogrammes RMQS 2001-2009](Datasets-Theme-Agriculture-Sols#osfde26f53e-5c29-5320-b53c-e38abea75fb5) | INRAE / Gis Sol | Métropole | 1 (~150 colonnes codées) | Carbone organique au site RMQS le plus proche | — |
+| [[Agriculture-Sols\|Datasets-Theme-Agriculture-Sols]] | [Stocks de carbone des sols (FAO)](Datasets-Theme-Agriculture-Sols#osff858525a-9fea-5ae3-93ab-43afab78483f) | INRA / Gis Sol | Métropole hors Corse | 1 | Stock de carbone des sols autour d'un lieu | — |
+| [[Environnement\|Datasets-Theme-Environnement]] | [CARHAB - Habitats](Datasets-Theme-Environnement#inpn-carhab_habitats) | MTE / PatriNat (INPN) | Hexagone, Corse, La Réunion | 2 (Hexagone absente de la fiche) | Quels habitats naturels sur cette parcelle ? | — |
+| [[Environnement\|Datasets-Theme-Environnement]] | [INPE](Datasets-Theme-Environnement#ignf_inpe) | IGEDD / IGN / CNES | Métropole + DROM (sauf Guyane) | 1 | Plans d'eau d'une commune et volume stocké | — |
+| [[Environnement\|Datasets-Theme-Environnement]] | [Mesures compensatoires](Datasets-Theme-Environnement#cerema_mesures-compensatoires) | Cerema | Métropole + DROM | 4 | Ce terrain fait-il l'objet d'une mesure compensatoire ? | — |
+| [[Environnement\|Datasets-Theme-Environnement]] | [Masses d'eau « moins que bon »](Datasets-Theme-Environnement#mte_masses-eau) | MTE | Métropole | 3 | Mon exploitation est-elle sur une masse d'eau en déficit ? | — |
+| [[Environnement\|Datasets-Theme-Environnement]] | [CORINE Land Cover](Datasets-Theme-Environnement#mtect_corine-land-cover) | MTECT / Copernicus | Métropole + DROM | 21 (millésimes, garder CLC18/CHA18) | Occupation du sol dominante autour d'un lieu | — |
+| [[Littoral-Mer\|Datasets-Theme-Littoral-Mer]] | [Délimitations maritimes](Datasets-Theme-Littoral-Mer#bdml_delmarxml) | Shom | Espaces maritimes français (monde) | 0 sur la Géoplateforme (WFS du Shom) | Ce point est-il dans les eaux territoriales ? | — |
+| [[Littoral-Mer\|Datasets-Theme-Littoral-Mer]] | [Parcelles du Conservatoire du littoral](Datasets-Theme-Littoral-Mer#cdl_parcelles) | Conservatoire du littoral | Littoral métropole + outre-mer | 1 | Cette parcelle appartient-elle au Conservatoire ? | — |
+| [[Littoral-Mer\|Datasets-Theme-Littoral-Mer]] | [Périmètres du Conservatoire du littoral](Datasets-Theme-Littoral-Mer#cdl_perimetres) | Conservatoire du littoral | Littoral métropole + outre-mer | 1 | Ce terrain est-il dans un périmètre d'intervention ? | — |
+| [[Énergie\|Datasets-Theme-Energie]] | [ENR - Interdiction ZAER sauf toiture](Datasets-Theme-Energie#enr_interdiction-zaer-sauf-toitures) | OFB | France | 1 (+1 doublon hors fiche) | Solaire au sol possible ou toiture seulement ? | — |
+| [[Énergie\|Datasets-Theme-Energie]] | [ENR - Potentiel solaire des toitures](Datasets-Theme-Energie#enr_potentiel-solaire-batiment) | Cerema | France | 1 (lien de la fiche erroné) | Potentiel solaire du toit de mon bâtiment | — |
+| [[Énergie\|Datasets-Theme-Energie]] | [ENR - Zones d'accélération arrêtées](Datasets-Theme-Energie#enr_zaer) | IGN | France | 1 (casse du namespace) | Zones d'accélération PV de ma commune | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Commune touristique et station classée](Datasets-Theme-Tourisme#anett_commune-touristique-et-station-classee) | ANETT | France (quasi tout en métropole) | 2 (namespace partagé `LABELS.TOURISTIQUES`) | Annecy est-elle une station classée ? | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Villages étapes](Datasets-Theme-Tourisme#ffve_villages-etapes) | FFVE | France | 1 (namespace partagé `LABELS.TOURISTIQUES`) | Où faire une pause le long de l'A75 ? | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Stations vertes](Datasets-Theme-Tourisme#fsv_stations-vertes) | Fédération des Stations Vertes | France | 1 (namespace partagé `LABELS.TOURISTIQUES`) | Stations vertes dans le Massif central | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Clef Verte](Datasets-Theme-Tourisme#teragir_clef-verte) | Teragir | France | 1 (namespace partagé `TERAGIR`) | Camping écolabellisé près d'un lieu | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Pavillon Bleu](Datasets-Theme-Tourisme#teragir_pavillon-bleu) | Teragir | France (littoral, ports) | 1 (namespace partagé `TERAGIR`) | Plages Pavillon Bleu près d'un lieu | — |
+| [[Tourisme\|Datasets-Theme-Tourisme]] | [Traces de randonnée hivernale](Datasets-Theme-Tourisme#petzl_traces-rando-hivernale) | Fondation Petzl / Skitourenguru | Massifs montagneux | 1 | Traces de ski de rando au départ du Fornet | — |
+| [[Transport-Réglementation\|Datasets-Theme-Transport-Reglementation]] | [Transports exceptionnels](Datasets-Theme-Transport-Reglementation#ignf_bd-transports-exceptionnels) | IGN / Cerema | Métropole | 5 (dont 2 tables de liaison) | Cette route fait-elle partie d'un réseau TE ? | — |
+| [[Transport-Réglementation\|Datasets-Theme-Transport-Reglementation]] | [Restrictions UAS](Datasets-Theme-Transport-Reglementation#dgac_restrictions-uas) | DGAC / DSNA | National | 1 | Puis-je faire voler un drone ici, à quelle hauteur ? | — |
+| [[Transport-Réglementation\|Datasets-Theme-Transport-Reglementation]] | [Voirie DGF](Datasets-Theme-Transport-Reglementation#ignf_voirie-dgf) | IGN / DGCL | National | 4 (2 millésimes, sous-ensemble BD TOPO) | Cette route est-elle comptée dans la DGF ? | — |
+| [[Référentiels\|Datasets-Theme-Referentiels]] | [Géodésie et nivellement](Datasets-Theme-Referentiels#ignf_geodesie-et-nivellement) | IGN | National | 7 (dont 2 hors fiche) | Repère de nivellement le plus proche et son altitude | — |
+| [[Référentiels\|Datasets-Theme-Referentiels]] | [BD Carto État-Major](Datasets-Theme-Referentiels#ignf_bd-carto-em) | IGN | Métropole (partielle) | 22 (N3 + N4) | Ce terrain était-il boisé vers 1850 ? | — |
 
 Les 4 datasets ENR encore en `New dataset, review required` (parkings > 500 m², potentiel éolien terrestre, méthanisation, solaire au sol) seront ajoutés au thème Énergie s'ils passent en `Waiting for MCP use case definition`.
