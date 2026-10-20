@@ -43,7 +43,11 @@ Pour chaque dataset :
 
 Le titre de section est l'identifiant du dataset, ce qui donne une ancre stable (ex. `Datasets-Theme-Foret#ignf_bd-foret`).
 
-## Synthèse
+## Datasets activés
+
+Les 8 datasets déjà activés (BD TOPO, BD HAIE, ADMIN EXPRESS, Parcellaire Express, Contours IRIS, IRIS GE, INSEE Filosofi, Géoportail de l'Urbanisme) sont décrits avec le même gabarit dans [[Datasets activés|Datasets-Enabled]], avec en plus leur configuration et l'état de leurs schémas.
+
+## Synthèse des candidats
 
 | Thème | Dataset | Producteur | Couverture | Collections WFS | Exemple de cas d'usage | Issue |
 |---|---|---|---|---|---|---|
