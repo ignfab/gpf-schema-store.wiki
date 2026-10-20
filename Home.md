@@ -14,3 +14,7 @@ The roadmap is tracked with the [GitHub milestones](https://github.com/ignfab/gp
 | [v0.6.x - Improve primary key management](https://github.com/ignfab/gpf-schema-store/milestone/8) | 💡 unplanned | Declare the identifier properties (cleabs...) as primary keys via the overwrites and resolve a cleabs to its typename |
 | [v0.X - Schema Formats and Viewer](https://github.com/ignfab/gpf-schema-store/milestone/4) | 📋 open | Schema formats and viewer |
 | [v0.X - Schema Store Consolidation](https://github.com/ignfab/gpf-schema-store/milestone/5) | 📋 open | Schema Store Consolidation |
+
+## Datasets
+
+The analysis of the candidate datasets to enable is documented in [[Datasets analysis|Datasets-Analysis]].
